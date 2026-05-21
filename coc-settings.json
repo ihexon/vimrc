@@ -1,0 +1,37 @@
+{
+  "hover.floatConfig": {
+    "focusable": true
+  },
+  "languageserver": {
+    "golang": {
+      "command": "gopls",
+      "rootPatterns": [
+        "go.mod"
+      ],
+      "filetypes": [
+        "go"
+      ]
+    },
+    "bash": {
+      "command": "bash-language-server",
+      "args": [
+        "start"
+      ],
+      "filetypes": [
+        "sh",
+        "bash"
+      ]
+    },
+    "lua": {
+      "cwd": "/home/ihexon/.local/",
+      "command": "/home/ihexon/.local/bin/lua-language-server",
+      "filetypes": [
+        "lua"
+      ],
+      "rootPatterns": [
+        ".luarc.json",
+        ".git/"
+      ]
+    }
+  }
+}
